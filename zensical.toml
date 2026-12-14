@@ -99,6 +99,33 @@ show_root_members_full_path = true
 heading_level = 3
 
 
+[project.plugins.llmstxt]
+full_output = "llms-full.txt"
+
+[project.plugins.llmstxt.sections]
+"Basics" = [
+    "index.md",
+    "getting-started.md",
+    "pool-adapters.md",
+    "raw-queries.md",
+    "quality-of-life.md",
+]
+"Features" = [
+    "async.md",
+    "cleanup.md",
+]
+"Instrumentation" = [
+    "instrumentation/index.md",
+    "instrumentation/prometheus.md",
+    "instrumentation/sentry.md",
+    "instrumentation/custom.md",
+]
+"Reference" = [
+    "api.md",
+    "api-types.md",
+]
+
+
 # ----------------------------------------------------------------------------
 # Markdown extensions.
 #
